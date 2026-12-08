@@ -1,0 +1,104 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+section {
+    height: 100vh;
+    overflow: hidden;
+}
+
+.linear {
+    background: linear-gradient(to bottom right, #0f2027 0%, #3b82f6 25%, #a855f7 50%, #f472b6 75%, #fbff24 100%);
+    color: white;
+}
+
+.linear h1 {
+    font-size: 8rem;
+    color: white;
+}
+
+.linear p {
+    font-size: 4rem;
+    color: #fffacd;
+}
+
+.linear button {
+    background: linear-gradient(to right, #f472b6 0%, #a855f7 50%, #fbff24 100%);
+    color: white;
+    font-size: 4rem;
+    border: none;
+    cursor: pointer;
+}
+
+.radial {
+    background: radial-gradient(circle at 30% 40%, #67e8f9 0%, #6366f1 25%, #a855f7 50%, #581c87 75%, #0f172a 100%);
+    color: #f8fafc;
+}
+
+.radial h1 {
+    font-size: 7rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.radial p {
+    font-size: 3.5rem;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.radial .first {
+    color: #cffafe;
+}
+
+.radial .second {
+    color: #ede9fe;
+    letter-spacing: 1px;
+}
+
+.radial h2 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #a5f3fc;
+    text-transform: capitalize;
+}
+
+.conic {
+    background: conic-gradient(from 45deg at 50% 50%, #ff4d6d 0%, #ff9f1c 15%, #ffe66d 30%, #2ec4b6 45%, #4361ee 60%, #9b5de5 75%, #f15bb5 90%, #ff4d6d 100%);
+    color: white;
+}
+
+.conic h1 {
+    font-size: 6rem;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.conic p {
+    font-size: 2rem;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.conic .first {
+    color: #fff7ed;
+}
+
+.conic .second {
+    color: #f8fafc;
+    letter-spacing: 1px;
+}
+
+.conic h2 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #fff176;
+    text-transform: capitalize;
+    font-style: italic;
+}
